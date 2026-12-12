@@ -2,7 +2,7 @@
 
 ### Leadership. Technology. Community.
 
-![Patrick Barnett](https://patricksbarnett.wordpress.com/wp-content/uploads/2026/12/patrick-barnett-homepage-portrait.png?w=1024)
+![Patrick Barnett](./patrick-barnett.jpg)
 
 ![Independent Consulting](https://img.shields.io/badge/INDEPENDENT-CONSULTING-E05534?style=for-the-badge)
 ![Location](https://img.shields.io/badge/MICHIGAN-USA-091217?style=for-the-badge)
